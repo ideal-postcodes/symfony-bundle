@@ -6,6 +6,7 @@ namespace IdealPostcodes\Symfony;
 
 use IdealPostcodes\Client;
 use IdealPostcodes\IdealPostcodes;
+use InvalidArgumentException;
 use Psr\Http\Client\ClientInterface;
 use Psr\Http\Message\RequestFactoryInterface;
 use Psr\Http\Message\StreamFactoryInterface;
@@ -18,13 +19,13 @@ use Psr\Http\Message\StreamFactoryInterface;
  */
 final class ClientFactory
 {
-    public const VERSION = '0.1.1'; // x-release-please-version
+    public const VERSION = '0.1.2'; // x-release-please-version
 
     /**
      * @param  array<string, scalar|null>  $headers
      */
     public static function create(
-        string $apiKey,
+        ?string $apiKey,
         ?string $managementKey = null,
         ?string $baseUri = null,
         array $headers = [],
@@ -32,6 +33,10 @@ final class ClientFactory
         ?RequestFactoryInterface $requestFactory = null,
         ?StreamFactoryInterface $streamFactory = null,
     ): Client {
+        if ($apiKey === null || $apiKey === '') {
+            throw new InvalidArgumentException("Ideal Postcodes needs an API key. Set ideal_postcodes.api_key in config/packages/ideal_postcodes.yaml to '%env(IDPC_API_KEY)%' and IDPC_API_KEY in .env.local.");
+        }
+
         $factory = IdealPostcodes::factory()
             ->withApiKey($apiKey)
             ->withManagementKey($managementKey);

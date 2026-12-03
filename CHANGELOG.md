@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2026-12-03)
+
+### Bug Fixes
+
+* Install the bundle before it is configured, and name the missing API key setting on first use
+* SDK audit 2026-12-02 PHP findings
+
 ## 0.1.1 (2026-11-23)
 
 ### Bug Fixes
