@@ -19,7 +19,7 @@ use Psr\Http\Message\StreamFactoryInterface;
  */
 final class ClientFactory
 {
-    public const VERSION = '0.1.2'; // x-release-please-version
+    public const VERSION = '0.1.3'; // x-release-please-version
 
     /**
      * @param  array<string, scalar|null>  $headers

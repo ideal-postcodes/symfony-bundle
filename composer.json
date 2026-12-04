@@ -26,8 +26,8 @@
         "issues": "https://github.com/ideal-postcodes/feedback/issues"
     },
     "require": {
-        "php": "^8.2",
-        "ideal-postcodes/sdk": "^0.1",
+        "php": "^8.3",
+        "ideal-postcodes/sdk": "^0.2",
         "symfony/config": "^6.4 || ^7.0 || ^8.0",
         "symfony/dependency-injection": "^6.4 || ^7.0 || ^8.0",
         "symfony/http-kernel": "^6.4 || ^7.0 || ^8.0"
@@ -47,7 +47,7 @@
             "url": "../php",
             "options": {
                 "versions": {
-                    "ideal-postcodes/sdk": "0.1.0"
+                    "ideal-postcodes/sdk": "0.2.0"
                 }
             }
         }

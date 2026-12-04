@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 (2026-12-04)
+
+### Features
+
+* Require PHP 8.3 (merge on or after 2026-12-31)
+
 ## 0.1.2 (2026-12-03)
 
 ### Bug Fixes

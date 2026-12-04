@@ -2,7 +2,7 @@
 
 # Ideal Postcodes Symfony Bundle
 
-Configure your Ideal Postcodes API key once and inject the [PHP SDK](https://packagist.org/packages/ideal-postcodes/sdk) client into your services. Symfony 6.4, 7 or 8, PHP 8.2 or later.
+Configure your Ideal Postcodes API key once and inject the [PHP SDK](https://packagist.org/packages/ideal-postcodes/sdk) client into your services. Symfony 6.4, 7 or 8, PHP 8.3 or later.
 
 ```bash
 composer require ideal-postcodes/symfony-bundle
